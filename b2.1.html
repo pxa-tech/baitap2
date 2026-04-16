@@ -1,0 +1,103 @@
+<html>
+    <head>
+        <style>
+            body {
+                width: 1200px;
+                margin: auto;
+            }
+        </style>
+
+    </head>
+    <body>
+        <h1 style="width: 100%; text-align: center;">ĐĂNG KÝ THÔNG TIN CÁ NHÂN</h1>
+        <table style="width: 100%;">
+             <tr>
+                <td style="width: 20%;">Tài khoản</td>
+                <td style="width: 80%;">
+                    <input type = "text" style="width: 300px;">
+                </td>
+            </tr>
+
+             <tr>
+                <td style="width: 20%;">Mật khẩu</td>
+                <td style="width: 80%;">
+                    <input type = "text" style="width: 300px;">
+                </td>
+            </tr>
+
+             <tr>
+                <td style="width: 20%;">Nhập lại mật khẩu</td>
+                <td style="width: 80%;">
+                    <input type = "text" style="width: 300px;">
+                </td>
+            </tr>
+
+             <tr>
+                <td style="width: 20%;">Email</td>
+                <td style="width: 80%;">
+                    <input type = "text" style="width: 300px;">
+                </td>
+            </tr>
+
+             <tr>
+                <td style="width: 20%;">Họ tên</td>
+                <td style="width: 80%;">
+                    <input type = "text" style="width: 300px;">
+                </td>
+            </tr>
+            <form>
+            <tr>
+                <td style="width: 20%;">Giới tính</td>
+                <td style="width: 80%;">
+                    <input type="radio" id="gtNam" name="GT" value="Nam"> <lable for="css">Nam</lable>
+                    <input type="radio" id="gtNu" name="GT" value="Nữ"> <lable for="css">Nữ</lable>
+                </td>
+            </tr>
+            </form>
+
+            <form>
+            <tr>
+                <td style="width: 20%;">Quê quán</td>
+                <td style="width: 80%;">
+                    <select id="quequan" name="quequan" style="width: 100px;">
+                        <option value="cantho">Cần Thơ</option>
+                        <option value="hanoi">Hà nội</option>
+                        <option value="hungyen">Hưng Yên</option>
+                        <option value="thaibinh">Thái Bình</option>
+                    </select>
+                </td>
+            </tr>
+            </form>
+
+            <form>
+            <tr>
+                <td style="width: 20%;">Sở thích</td>
+                <td style="width: 80%;">
+                    <input type="checkbox" id="sothich1" name="sothich1" value="Điện ảnh">
+                    <label for="sothich1">Điện ảnh</label>
+                    <input type="checkbox" id="sothich2" name="sothich2" value="Âm nhạc">
+                    <label for="sothich2">Âm nhạc</label>
+                    <input type="checkbox" id="sothich3" name="sothich3" value="Thể thao">
+                    <label for="sothich3">Thể thao</label>
+                </td>
+            </tr>
+            </form>
+
+            <tr>
+                <td style="width: 20%;">Ghi chú cá nhân</td>
+                <td style="width: 80%;">
+                    <textarea name="note" rows="4"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td style="width: 20%;"></td>
+                <td style="width: 80%;">
+                    <button class="submit">Lưu</button>
+                    <button class="reset">Nhập lại</button>
+                </td>
+            </tr>
+
+        </table>
+    </body>
+</html>
